@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== Custom Global Styles ===== */
+body {
+    @apply bg-gray-100 font-sans text-gray-800;
+}
+
+.sidebar {
+    @apply bg-gray-800 text-white min-h-screen w-64 p-4;
+}
+
+.sidebar a {
+    @apply block py-2 px-3 rounded hover:bg-gray-700 transition;
+}
+
+.main-content {
+    @apply flex-1 p-6;
+    @apply bg-gray-50;
+   margin-left: 32rem; /* Adjust based on sidebar width */
+
+}
+
+.card {
+    @apply bg-white shadow-lg rounded-2xl p-6 border border-gray-100;
+    margin-left: 32rem;
+}
+
+.btn-primary {
+    @apply bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition;
+}
